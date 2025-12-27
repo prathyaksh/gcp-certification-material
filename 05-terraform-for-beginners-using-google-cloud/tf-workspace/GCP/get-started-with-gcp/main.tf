@@ -16,6 +16,7 @@ provider "google" {
 
 resource google_storage_bucket "GCS1"{
   name = "bucket-from-tf-up"
+  location = "US"
 }
 
 
